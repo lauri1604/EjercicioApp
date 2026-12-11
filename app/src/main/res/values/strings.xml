@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">EjercicioApp</string>
+    <string name="control_de_ejercicio">CONTROL DE EJERCICIO</string>
+    <string name="minutos_de_ejercicio">minutos_realizados: </string>
+    <string name="añadir_10_minutos">Añadir 10 min</string>
+    <string name="reiniciar">Reiniciar</string>
+    <string name="ver_resumen">Ver_resumen</string>
+    <string name="resumen">RESUMEN</string>
+    <string name="minutos_realizados">Minutos realizados: </string>
+    <string name="nivel_de_ejercicio">Nivel: </string>
+    <string name="bajo">Bajo</string>
+    <string name="medio">Medio</string>
+    <string name="alto">Alto</string>
+</resources>
