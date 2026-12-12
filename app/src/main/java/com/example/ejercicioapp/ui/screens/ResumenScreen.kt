@@ -24,7 +24,6 @@ fun ResumenScreen(modifier: Modifier = Modifier, minutos: Int, onVolver: () -> U
         Spacer(modifier = modifier.height(16.dp))
         Text("${stringResource(R.string.minutos_realizados)} $minutos", fontSize = 30.sp)
         Spacer(modifier = modifier.height(16.dp))
-        Text(stringResource(R.string.nivel_de_ejercicio), fontSize = 24.sp)
         val nivel = when {
             minutos < 30 -> stringResource(R.string.bajo)
             minutos in 30..59 -> stringResource(R.string.medio)
